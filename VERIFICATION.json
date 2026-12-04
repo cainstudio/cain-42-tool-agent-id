@@ -1,0 +1,16 @@
+{
+ "service": "agent-id",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 12 passed in 2.60s ==============================",
+ "test_files": 1,
+ "seconds": 4.2,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "e234-governed-nonidentity-2026-11-24",
+  "e235-coverage-nonidentity-2026-11-24",
+  "e402c-identity-regeneration-2026-11-26",
+  "real-memory-multi-agent-2026-11-29"
+ ]
+}
